@@ -7,5 +7,5 @@ import react from "@astrojs/react";
 export default defineConfig({
   integrations: [tailwind(), react()],
   site: 'https://vannirriesarmiento.github.io',
-  base: '/portfolio',
+  base: '/portfolio-2024',
 });
